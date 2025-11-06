@@ -112,7 +112,6 @@ const QuizApp = () => {
         </ScrollView>
     );
 };
-"Test"
 
 export default QuizApp;
 
